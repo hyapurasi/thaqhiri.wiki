@@ -30,4 +30,4 @@ La metodología de desarrollo de software educativo que se utilizará será vali
 
 **5. Referencias bibliográficas**
 
-*Yapurasi, H. (2015). Efecto del Programa Thaqhiri en el Proceso de Indagación Científica de los estudiantes de la Institución Educativa Fe y Alegría 34 de Lima - 2015. Recuperado de http://repositorio.upch.edu.pe/handle/upch/129
+* Yapurasi, H. (2015). Efecto del Programa Thaqhiri en el Proceso de Indagación Científica de los estudiantes de la Institución Educativa Fe y Alegría 34 de Lima - 2015. Recuperado de http://repositorio.upch.edu.pe/handle/upch/129
