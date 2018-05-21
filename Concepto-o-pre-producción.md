@@ -1,6 +1,4 @@
-Welcome to the Thaqhiri wiki!
 
-Bienvenido al wiki de Thaqhiri.
 
 **Indagación ** es el proceso de búsqueda de respuesta a una pregunta basada en evidencias.
 
