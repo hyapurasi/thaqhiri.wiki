@@ -22,5 +22,6 @@ La aplicación web Thaqhiri podrá ser utilizada por los profesores y estudiante
 La aplicación web Thaqhiri se desarrolla bajo el enfoque de la indagación científica, y el aprendizaje experiencial como teoría que lo sustenta. Con la validación del software, también será validada la teoría que sustenta su desarrollo. Constituye un aporte teórico de la investigación.
 La metodología de desarrollo de software educativo que se utilizará será validada, esto constituye un aporte metodológico de la investigación.
 
-**Referencias bibliográficas**
+**5. Referencias bibliográficas**
+
 Yapurasi, H. (2015). Efecto del Programa Thaqhiri en el Proceso de Indagación Científica de los estudiantes de la Institución Educativa Fe y Alegría 34 de Lima - 2015. Recuperado de http://repositorio.upch.edu.pe/handle/upch/129
