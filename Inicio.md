@@ -2,7 +2,7 @@ Welcome to the thaqhiri wiki!
 
 Bienvenid@ al wiki de Thaqhiri
 
-Thaqhiri es un proyecto de software educativo, el inicialmente será ofrecido en una aplicación web.
+Thaqhiri es un proyecto de software educativo, inicialmente será ofrecido en una aplicación web.
 
 Para desarrollar el proyecto se está siguiente la Metodología para el desarrollo de software multimedia
 educativo MEDESME, propuesta por García, Vite, Navarrete y García (2016).
